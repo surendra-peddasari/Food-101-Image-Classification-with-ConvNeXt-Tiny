@@ -2,6 +2,8 @@
 
 A PyTorch project that classifies food photos into 101 categories using a fine-tuned, ImageNet-pretrained ConvNeXt-Tiny model. The complete notebook, requirements, visualizations, and project guide are inside the named project folder.
 
+**Main notebook:** [Open the step-by-step notebook](Food-101-Image-Classification-with-ConvNeXt-Tiny/scripts/101-Food_Classes.ipynb).
+
 ## Repository layout
 
 ```text
