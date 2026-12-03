@@ -1,12 +1,10 @@
-# Source dataset and generated cache are large; download/rebuild locally.
+# Large local-only data and generated artifacts
 Dataset/
-outputs/cache_256.npy
-outputs/cache_256.done
+**/outputs/cache_256.npy
+**/outputs/cache_256.done
+**/outputs/convnext_tiny_best.pth
 
-# Model checkpoint is larger than a regular GitHub file upload limit.
-outputs/convnext_tiny_best.pth
-
-# Python/Jupyter local environment files.
+# Python/Jupyter local files
 .venv/
 venv/
 __pycache__/

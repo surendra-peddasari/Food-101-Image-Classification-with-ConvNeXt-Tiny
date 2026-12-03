@@ -5,14 +5,16 @@ This guide explains how to set up, run, and interpret the Food-101 image-classif
 ## Project layout
 
 ```text
-101_Food_Classes/
-├── 101-Food_Classes.ipynb     # Main, step-by-step workflow
-├── Dataset/                   # 101 class folders with source photos
-├── images/                    # Generated galleries and graphs
-├── outputs/                   # Indexes, splits, cache, model, and metrics
+repository root/
 ├── README.md
-├── PROJECT_GUIDE.md
-└── requirements.txt
+├── .gitignore
+└── Food-101-Image-Classification-with-ConvNeXt-Tiny/
+    ├── 101-Food_Classes.ipynb # Main, step-by-step workflow
+    ├── Dataset/               # Local source photos; not committed
+    ├── images/                # Generated galleries and graphs
+    ├── outputs/               # Indexes, splits, cache, model, and metrics
+    ├── PROJECT_GUIDE.md
+    └── requirements.txt
 ```
 
 ## Requirements and hardware

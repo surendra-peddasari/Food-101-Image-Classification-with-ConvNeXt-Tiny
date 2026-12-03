@@ -102,5 +102,5 @@
   "tuna_tartare",
   "waffles"
  ],
- "IMAGE_ROOT": "C:\\Users\\pedda\\yolov8_env\\AI_PROJECTS\\101-Food_Classes\\101_Food_Classes\\Dataset"
+ "IMAGE_ROOT": "Dataset"
 }
