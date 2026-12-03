@@ -9,7 +9,8 @@ repository root/
 ├── README.md
 ├── .gitignore
 └── Food-101-Image-Classification-with-ConvNeXt-Tiny/
-    ├── 101-Food_Classes.ipynb # Main, step-by-step workflow
+    ├── scripts/
+    │   └── 101-Food_Classes.ipynb # Main, step-by-step workflow
     ├── Dataset/               # Local source photos; not committed
     ├── images/                # Generated galleries and graphs
     ├── outputs/               # Indexes, splits, cache, model, and metrics
@@ -57,7 +58,7 @@ Download the archive from [this Food-101 dataset ZIP](https://d3ilbtxij3aepc.clo
 
 ## Notebook workflow: run cells in order
 
-Open `101-Food_Classes.ipynb` in Jupyter or VS Code and execute the cells from top to bottom. Markdown cells explain what each stage does and how to interpret its results.
+Open `scripts/101-Food_Classes.ipynb` in Jupyter or VS Code and execute the cells from top to bottom. Markdown cells explain what each stage does and how to interpret its results.
 
 ### Dataset inspection
 

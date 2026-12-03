@@ -9,7 +9,8 @@ A PyTorch project that classifies food photos into 101 categories using a fine-t
 ├── README.md
 ├── .gitignore
 └── Food-101-Image-Classification-with-ConvNeXt-Tiny/
-    ├── 101-Food_Classes.ipynb
+    ├── scripts/
+    │   └── 101-Food_Classes.ipynb
     ├── PROJECT_GUIDE.md
     ├── requirements.txt
     ├── Dataset/       # Download and extract locally; not committed
@@ -35,7 +36,7 @@ The official Food-101 split lists were not present in the project copy. A custom
 2. Create and activate a virtual environment.
 3. Install packages from `Food-101-Image-Classification-with-ConvNeXt-Tiny/requirements.txt`.
 4. Download/extract the dataset into `Food-101-Image-Classification-with-ConvNeXt-Tiny/Dataset/`.
-5. Open the notebook with the project folder as the Jupyter working directory and run its cells in order.
+5. Open `scripts/101-Food_Classes.ipynb` with the project folder as the Jupyter working directory and run its cells in order.
 
 The notebook creates a roughly **19.9 GB** image cache. It may also download pretrained ImageNet weights on the first model setup. More setup details are in the [Project Guide](Food-101-Image-Classification-with-ConvNeXt-Tiny/PROJECT_GUIDE.md).
 
